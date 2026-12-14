@@ -1,5 +1,13 @@
 # FAB Padel Junior Championship 2026
 
+> ⚠️ **CANCELLED** (status as of 14 December 2026). The event will not take place. These documents are kept as an archive.
+>
+> **Follow-up:**
+> - Notify any sponsors who received the proposal, and any pairs who registered.
+> - Refund registration fees that were already paid.
+>
+> The FAB Academy launches separately as a Holiday Camp; see [../fab-academy/](../fab-academy/).
+
 One-day youth padel tournament by **FAB Padel Club**, held on **Saturday, 19 December 2026**. It also launches the **FAB Padel Club Academy**.
 
 | File | Audience | Contents |
