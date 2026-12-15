@@ -5,15 +5,15 @@
 |---|---|
 | Program | FAB Academy Level 1: dari dasar sampai siap main match |
 | Coach | Coach Kurnia Junaidi |
-| Jumlah sesi | 6 sesi |
-| Harga | **Rp2.500.000 per orang** (±Rp416.700 per sesi) |
-| Masa berlaku | 6 sesi diselesaikan dalam 2–3 minggu |
-| Kapasitas | Maksimal 4 peserta per kelas `[TBC]` |
+| Jumlah pertemuan | 6× pertemuan |
+| Harga | **Rp2.500.000/pax** (±Rp416.700 per pertemuan) |
+| Periode | **21 Desember 2026 – 4 Januari 2027** |
+| Kapasitas | U-9 & U-14 maks. **6 peserta** · U-18 & Adult maks. **4 peserta** |
 | Level | Pemula, sampai pemain yang ingin merapikan teknik dasar |
 | Lokasi | FAB Padel Club (indoor), Jl. Lurah No.55, Gandaria, Kebayoran Lama, Jakarta Selatan 12240 |
 | Deadline daftar | **Jumat, 18 Desember 2026**, bayar penuh di muka |
 
-## Kurikulum: 6 sesi
+## Kurikulum: 6 pertemuan
 | Sesi | Materi | Yang dipelajari |
 |---|---|---|
 | **Meet 1** | Forehand, Backhand & Lob | Dasar groundstroke: timing, keseimbangan, kontak bola yang bersih. Ditambah lob untuk mendorong lawan ke belakang dan merebut posisi net. |
@@ -28,12 +28,12 @@
 ## Kelompok & jadwal tetap
 Peserta masuk kelas sesuai golongan usia saat pendaftaran.
 
-| Kelompok | Usia | Hari | Jam |
-|---|---|---|---|
-| **U-9** | di bawah 9 tahun | Senin, Rabu, Jumat | 09.00–11.00 |
-| **U-14** | 9–13 tahun | Senin, Rabu, Jumat | 13.00–15.00 |
-| **U-18** | 14–17 tahun | Selasa, Kamis, Sabtu | 09.00–11.00 |
-| **Adult** | 18 tahun ke atas | Selasa, Kamis, Sabtu | 13.00–15.00 |
+| Kelompok | Usia | Hari | Jam | Maks. peserta |
+|---|---|---|---|---|
+| **U-9** | di bawah 9 tahun | Senin, Rabu, Jumat | 09.00–11.00 | 6 |
+| **U-14** | 9–13 tahun | Senin, Rabu, Jumat | 13.00–15.00 | 6 |
+| **U-18** | 14–17 tahun | Selasa, Kamis, Sabtu | 09.00–11.00 | 4 |
+| **Adult** | 18 tahun ke atas | Selasa, Kamis, Sabtu | 13.00–15.00 | 4 |
 
 ## Kalender Batch 1
 Jumat **25 Des (Natal)** dan **1 Jan (Tahun Baru)** libur. Dua sesi U-9 dan U-14 yang jatuh di hari itu dipindah ke jam 11.00–13.00: U-9 ke **Selasa**, U-14 ke **Kamis** (dicetak tebal di tabel). Semua kelas selesai sebelum jam 15.00.
@@ -47,22 +47,22 @@ Jumat **25 Des (Natal)** dan **1 Jan (Tahun Baru)** libur. Dua sesi U-9 dan U-14
 
 \*Kamis 24 Des adalah cuti bersama Natal. Kelas tetap berjalan.
 
-Coach Kurnia hanya mengajar Academy sampai **jam 15.00**. Setelah itu beliau melatih murid private reguler.
+**Senin, 4 Januari 2027** adalah **hari cadangan** untuk sesi pengganti (reschedule). Ini hari terakhir periode program.
 
-Semua kelas selesai **sebelum sekolah masuk kembali** (U-9/U-14 pada 30 Des, U-18/Adult pada 2 Jan).
+Coach Kurnia hanya mengajar Academy sampai **jam 15.00**. Setelah itu beliau melatih murid private reguler.
 
 ## Durasi sesi berdasarkan jumlah peserta
 | Peserta di kelas | Durasi per sesi |
 |---|---|
-| 3–4 orang | 2 jam |
+| 3 orang atau lebih | 2 jam |
 | 2 orang | 1,5 jam |
 | 1 orang (private) | 1 jam |
 
-Harga sama, Rp2.500.000 per orang. Kalau pesertanya sedikit, kamu mendapat sesi **semi-private atau private** dengan coach.
+Harga tetap Rp2.500.000/pax. Kalau pesertanya sedikit, kamu mendapat sesi **semi-private atau private** dengan coach.
 
 ## Aturan
 - **Pembayaran:** penuh di muka. Tempat baru terkonfirmasi setelah pembayaran diterima.
-- **Masa berlaku:** 6 sesi harus selesai dalam **maksimal 3 minggu** sejak sesi pertama.
+- **Periode:** semua 6 pertemuan, termasuk sesi pengganti, harus selesai dalam periode **21 Des 2026 – 4 Jan 2027**. Sesi yang belum dipakai setelah 4 Januari dianggap hangus.
 - **Reschedule:**
   - Hanya ke jadwal **golongan usia yang sama**.
   - Konfirmasi ke admin **paling lambat H-1**, menyesuaikan ketersediaan coach dan court.
@@ -77,8 +77,14 @@ Harga sama, Rp2.500.000 per orang. Kalau pesertanya sedikit, kamu mendapat sesi 
 - Bawa air minum. Cafetaria, shower dan locker tersedia.
 
 ## Coach
-**Coach Kurnia Junaidi**, Head Coach FAB Academy.
-Pemain padel Indonesia terdaftar di **FIP (International Padel Federation)**, aktif bertanding di turnamen internasional. `[KONFIRMASI: pastikan profil FIP padelfip.com/player/kurnia-junaidi adalah beliau, dan cek ejaan nama: Junaidi atau Junaedi. Kalau bukan beliau, hapus kalimat ini.]`
+**Coach Kurnia Junaidi, SE., SH., MH.**, Head Coach FAB Academy
+
+- **Pelatih padel bersertifikat**. Fokus di padel sejak Desember 2023, terdaftar di **FIP (International Padel Federation)** dan aktif bertanding di turnamen internasional.
+- Pelatih tenis bersertifikat **ITF (International Tennis Federation) Level 1 & 2**.
+- **Mantan pelatih nasional** program tenis pelajar/junior Indonesia di **Ragunan, Jakarta**.
+- **Lebih dari 8 tahun melatih**, terutama di program pembinaan junior nasional.
+- **Mantan pemain tenis senior Top 20 nasional**.
+- Pernah mewakili Indonesia di program coaching internasional di University of Queensland, Australia.
 
 ## Fasilitas venue
 Indoor · AC · VIP Lounge · Shower & Locker · Ball Launcher · Ball Boy · Racquet Rental · Cafetaria & Restaurant · Free Parking · Valet · Mushola
